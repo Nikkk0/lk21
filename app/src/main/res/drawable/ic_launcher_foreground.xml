@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 1. Ambient Drop Shadow Layer (Centered Safe Zone x=30..85, y=32..76) -->
+    <path
+        android:fillColor="#40000000"
+        android:pathData="M 31,34 L 39,34 L 39,69 L 51,69 C 57,69 61,69 66,75 L 58,78 C 54,74 50,74 44,74 L 39,74 L 39,78 L 31,78 Z"/>
+    <path
+        android:fillColor="#40000000"
+        android:pathData="M 55,34 L 63,34 L 63,78 L 55,78 Z M 63,51 C 69,43 74,35 80,32 L 87,32 C 81,37 73,48 67,54 Z M 59,47 C 63,51 73,69 79,78 L 71,78 C 66,71 57,56 53,51 Z"/>
+
+    <!-- 2. Monogram 'L' - Vertical Ribbon Stem -->
+    <path android:pathData="M 30,32 L 38,32 L 38,76 L 30,76 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="34" android:startY="32"
+                android:endX="34" android:endY="76">
+                <item android:offset="0.0" android:color="#FF333B"/>
+                <item android:offset="0.45" android:color="#E50914"/>
+                <item android:offset="1.0" android:color="#8A0810"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3. Monogram 'L' - Interlocking Bottom Ribbon Swoosh -->
+    <path android:pathData="M 30,68 C 38,68 45,68 52,72 L 46,76 C 40,73 34,73 30,73 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="30" android:startY="72"
+                android:endX="52" android:endY="72">
+                <item android:offset="0.0" android:color="#E50914"/>
+                <item android:offset="0.7" android:color="#B81D24"/>
+                <item android:offset="1.0" android:color="#7A0810"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 4. Monogram 'K' - Vertical Ribbon Stem -->
+    <path android:pathData="M 54,32 L 62,32 L 62,76 L 54,76 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="58" android:startY="32"
+                android:endX="58" android:endY="76">
+                <item android:offset="0.0" android:color="#FF333B"/>
+                <item android:offset="0.45" android:color="#E50914"/>
+                <item android:offset="1.0" android:color="#8A0810"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 5. Monogram 'K' - Sleek Upper Curved Diagonal Ribbon Arm -->
+    <path android:pathData="M 59,50 C 63,45 71,36 78,32 L 85,32 C 78,38 69,49 63,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="59" android:startY="50"
+                android:endX="85" android:endY="32">
+                <item android:offset="0.0" android:color="#A80E17"/>
+                <item android:offset="0.5" android:color="#E50914"/>
+                <item android:offset="1.0" android:color="#FF333B"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 6. Monogram 'K' - Sleek Lower Sweeping Diagonal Ribbon Arm with 3D Shadow Overlay -->
+    <path android:pathData="M 57,46 C 60,49 72,69 78,76 L 70,76 C 65,69 56,54 52,49 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="52" android:startY="46"
+                android:endX="78" android:endY="76">
+                <item android:offset="0.0" android:color="#FF333B"/>
+                <item android:offset="0.5" android:color="#E50914"/>
+                <item android:offset="1.0" android:color="#7A0810"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 7. Specular Top Edge Glints (Gleaming Edge Lighting) -->
+    <path
+        android:fillColor="#55FFFFFF"
+        android:pathData="M 30,32 L 38,32 L 38,33.5 L 30,33.5 Z M 54,32 L 62,32 L 62,33.5 L 54,33.5 Z M 78,32 L 85,32 L 83,33.5 L 78,33.5 Z"/>
+</vector>

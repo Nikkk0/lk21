@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+│
+├── <head>
+│   ├── <meta name="author" content="LK21">
+│   ├── <meta charset="UTF-8">
+│   ├── <meta name="viewport" content="width=device-width, initial-scale=1.0">
+│   ├── <meta name="theme-color" content="#000001">
+│   ├── <meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+│   │
+│   ├── <link rel="icon" href="https://assets.assetsy.de/favicon.ico">            [shortcut icon]
+│   ├── <link rel="profile" href="https://gmpg.org/xfn/11">
+│   ├── <link rel="apple-touch-icon" sizes="{57,60,72,76,114,120,144,152,180}">   [9 varian]
+│   ├── <link rel="icon" type="image/png" sizes="{16,32,96,192}">                 [4 varian]
+│   │
+│   ├── <link rel="preconnect" href="https://assets.assetsy.de" crossorigin>
+│   ├── <link rel="preconnect" href="https://poster.assetsy.de" crossorigin>
+│   ├── <link rel="preconnect" href="https://social.d21.team" crossorigin>
+│   ├── <link rel="preconnect" href="https://videonode.de" crossorigin>
+│   ├── <link rel="dns-prefetch" href="https://assets.assetsy.de">
+│   ├── <link rel="dns-prefetch" href="https://donasi.assetsy.de">
+│   ├── <link rel="dns-prefetch" href="https://poster.assetsy.de">
+│   │
+│   ├── <link rel="stylesheet" href="https://assets.assetsy.de/css/style.css?v=v000009">
+│   ├── <link rel="stylesheet" href="https://assets.assetsy.de/css/single.css?v=v000009">
+│   ├── <link rel="stylesheet" href="https://assets.assetsy.de/css/query.css?v=v000009">
+│   │
+│   ├── <link rel="manifest" href="/manifest.json">
+│   ├── <link rel="amphtml" href="https://lite.dadadidi.de/lego-batman-movie-2017">
+│   ├── <link rel="canonical" href="https://tv.lk21official.dev/lego-batman-movie-2017">
+│   │
+│   ├── <title>Lk21 Nonton The Lego Batman Movie (2017) Sub Indo | Streaming dan Download Film Full Movie HD</title>
+│   ├── <meta name="description" content="Streaming The Lego Batman Movie (2017) gratis subtitle indonesia kualitas HD. Saksikan aksi seru Ralph Fiennes, Michael Cera, Rosario Dawson, Will Arnett">
+│   │
+│   ├── ── OPEN GRAPH ──
+│   ├── <meta property="og:title" content="Lk21 Nonton The Lego Batman Movie (2017)...">
+│   ├── <meta property="og:description" content="...">
+│   ├── <meta property="og:type" content="movie">
+│   ├── <meta property="og:url" content="https://mamamas.xyz/lego-batman-movie-2017">
+│   ├── 🖼️ <meta property="og:image" content="https://poster.assetsy.de/wp-content/uploads/2017/02/film-the-lego-batman-movie-2017.jpg">
+│   ├── 🖼️ <meta property="og:image:width" content="200">
+│   ├── 🖼️ <meta property="og:image:height" content="300">
+│   ├── <meta property="og:site_name" content="LK21">
+│   │
+│   ├── ── ARTICLE META ──
+│   ├── <meta property="og:type" content="article">
+│   ├── <meta property="article:publisher" content="https://lk21.de">
+│   ├── <meta property="article:published_time" content="2021-03-02T03:20:00+00:00">
+│   ├── <meta property="article:modified_time" content="2021-03-06T11:12:32+00:00">
+│   │
+│   ├── ── TWITTER CARD ──
+│   ├── <meta name="twitter:card" content="summary">
+│   ├── <meta name="twitter:title" content="...">
+│   ├── <meta name="twitter:description" content="...">
+│   ├── 🖼️ <meta name="twitter:image" content="https://poster.assetsy.de/wp-content/uploads/2017/02/film-the-lego-batman-movie-2017.jpg">
+│   ├── <meta name="twitter:site" content="@thelk21">
+│   │
+│   ├── ── JSON-LD #1 (WebSite + Organization) ──
+│   ├── <script type="application/ld+json">
+│   │   { "@context":"http://schema.org", "@graph":[
+│   │       { "@type":"Website", "name":"Layarkaca21", "alternateName":"Lk21",
+│   │         "url":"https://mamamas.xyz",
+│   │         "potentialAction":{ "SearchAction" → "https://mamamas.xyz/search/?s={search_term_string}" },
+│   │         "sameAs":["thelk21"] },
+│   │       { "@type":"Organization", "name":"Lk21", "legalName":"Layarkaca21",
+│   │         "url":"https://mamamas.xyz",
+│   │         "logo":"https://mamamas.xyz/images/logo-layarkaca21.jpg" }
+│   │   ] }
+│   ├── </script>
+│   │
+│   ├── ── JSON-LD #2 (Movie schema) ──
+│   ├── <script type="application/ld+json">
+│   │   { "@context":"https://schema.org", "@type":"Movie",
+│   │     "name":"Lk21 Nonton The Lego Batman Movie (2017)...",
+│   │     "description":"Streaming The Lego Batman Movie (2017)...",
+│   │     🖼️ "image":"https://poster.assetsy.de/wp-content/uploads/2017/02/film-the-lego-batman-movie-2017.jpg",
+│   │     "datePublished":"2017-02-08",
+│   │     "genre":["Animation","Action","Adventure"],
+│   │     "actor":[
+│   │       {@type:Person,name:"Ralph Fiennes"},
+│   │       {@type:Person,name:"Michael Cera"},
+│   │       {@type:Person,name:"Rosario Dawson"},
+│   │       {@type:Person,name:"Will Arnett"}],
+│   │     "director":[{@type:Person,name:"Chris McKay"}],
+│   │     "aggregateRating":{ ratingValue:7.3, bestRating:10, ratingCount:145684 } }
+│   ├── </script>
+│   │
+│   ├── <script src="https://assets.assetsy.de/js/script.js?t=mobile&v=v000009"></script>
+│   └── <script src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.3.2/lazysizes.min.js" async></script>
+│
+│
+├── <body
+│     data-thumbnail_url="https://poster.assetsy.de/wp-content/uploads/"
+│     data-search_url="https://gudangvape.com/"
+│     data-yml_host="https://youlike.dadadidi.de/index.php"
+│     data-web_type="both"
+│     data-watchlist_url="https://dafton.de"
+│     data-vault_url="https://stash.dafton.de">
+│   │
+│   ├── ── NAV MOBILE ──
+│   ├── <nav class="mobile-nav">
+│   │   ├── <div class="menu-button">
+│   │   │   ├── <svg class="icon-open">  (hamburger)
+│   │   │   └── <svg class="icon-close"> (X, display:none)
+│   │   ├── <a class="mobile-logo" href="/"><span class="sr-only">Kembali ke halaman utama</span></a>
+│   │   ├── <form class="form-search" method="get" action="/search">
+│   │   │   └── <div.input-group>
+│   │   │       ├── <input.search-input name="s" placeholder="Cari judul film di Lk21">
+│   │   │       └── <button type="submit"><i class="fa-search"></i></button>
+│   │   └── <div id="mobile-menu" style="display:none">
+│   │       ├── <li><a href="/">HOME</a></li>
+│   │       ├── <li>Genre
+│   │       │   ├── /genre/{action,adventure,animation,comedy,crime,drama,family,fantasy}
+│   │       │   └── /genre/{horror,musical,mystery,romance,sci-fi,sport,thriller,war}
+│   │       ├── <li>NEGARA
+│   │       │   ├── /country/{usa,australia,china,india,uk}
+│   │       │   └── /country/{japan,south-korea,malaysia,russia,thailand}
+│   │       ├── <li>TAHUN
+│   │       │   ├── /year/{2026,2025,2024,2023,2022}
+│   │       │   └── /year/{2021,2020,2019,2018,2017}
+│   │       ├── <li>JELAJAHI
+│   │       │   ├── /populer, /most-commented, /rating, /release
+│   │       │   └── /rekomendasi-film-pintar, /latest, /cara-install-vpn, /privacy-policy
+│   │       └── <div class="mobile-social-nav">
+│   │           ├── .instagram → https://www.instagram.com/lk21fans/
+│   │           ├── .facebook  → https://www.facebook.com/groups/layarkaca21
+│   │           ├── .twitter   → https://x.com/thelk21
+│   │           └── .tele      → https://tele.lk21.de
+│   │
+│   ├── ── HEADER DESKTOP ──
+│   ├── <header>
+│   │   └── <div class="main-header">
+│   │       └── <div class="container">
+│   │           └── <nav class="navbar">
+│   │               ├── <a href="/" class="nav-brand"></a>
+│   │               ├── <form class="form-search" method="get" action="/search">
+│   │               └── <ul class="navbar-nav">
+│   │                   ├── <li>Genre (dropdown 2 kolom)
+│   │                   │   ├── /genre/{action,adventure,animation,biography,comedy,crime,documentary,drama,family,fantasy}
+│   │                   │   ├── /genre/{history,horror,musical,mystery,romance,sci-fi,sport,thriller,war,western}
+│   │                   │   └── <a class="dropdown-more" href="/rekomendasi-film-pintar/">Genre Lainnya</a>
+│   │                   ├── <li>Series (dropdown)
+│   │                   │   └── /latest-series, /series/ongoing, /series/complete, /series/asian, /series/west
+│   │                   ├── <li>Populer (dropdown)
+│   │                   │   └── /populer, /most-commented, /rating, /release, /latest
+│   │                   ├── <li>Negara (dropdown 2 kolom)
+│   │                   │   ├── /country/{usa,australia,china,france,germany,hong-kong,india,uk,italy,japan,canada,south-korea,malaysia,mexico,philippines,romania,russia,taiwan,thailand}
+│   │                   │   ├── Indonesia → http://www.21cineplex.com (target=_blank)
+│   │                   │   └── <a class="dropdown-more" href="/rekomendasi-film-pintar/">Negara Lainnya</a>
+│   │                   ├── <li>Tahun (dropdown 2 kolom)
+│   │                   │   ├── /year/{2026..2007}
+│   │                   │   └── <a class="dropdown-more" href="/rekomendasi-film-pintar/">Tahun Lainnya</a>
+│   │                   └── <li>+ More (dropdown)
+│   │                       ├── /rekomendasi-film-pintar
+│   │                       ├── https://www.facebook.com/groups/layarkaca21 (Request Movie)
+│   │                       ├── /cara-install-vpn, /privacy-policy, /dmca, /faq
+│   │
+│   ├── ── MAIN ──
+│   └── <main class="site-content">
+│       │
+│       │
+│       ├── ══════════════════════════════════════════
+│       ├── SECTION 1: PLAYER SECTION
+│       ├── ══════════════════════════════════════════
+│       ├── <section class="player-section-wrapper">
+│       │   └── <div class="container">
+│       │       └── <div class="player-area">
+│       │           │
+│       │           ├── <div class="player-wrapper">
+│       │           │   │
+│       │           │   ├── <div class="player-left">
+│       │           │   │   │
+│       │           │   │   └── <div class="main-player"
+│       │           │   │         data-post_id="8776"
+│       │           │   │         data-related_type="movie"
+│       │           │   │         data-host="mobile">
+│       │           │   │       │
+│       │           │   │       ├── <div id="adContainer" style="display:none">
+│       │           │   │       │   ├── 🖼️ <video id="videoAd"
+│       │           │   │       │   │        src=""
+│       │           │   │       │   │        poster="https://poster.assetsy.de/wp-content/uploads/2017/02/film-the-lego-batman-movie-2017.jpg"
+│       │           │   │       │   │        preload="none"
+│       │           │   │       │   │        playsinline="playsinline">
+│       │           │   │       │   ├── <button id="customPlayButton" aria-label="Play Video">
+│       │           │   │       │   │   └── <svg class="poster-icon"> (play triangle)
+│       │           │   │       │   ├── <a href="#" id="adsLink" target="_blank" rel="nofollow noopener"></a>
+│       │           │   │       │   └── <div id="skipAds">SKIP ADS</div>
+│       │           │   │       │
+│       │           │   │       ├── <div class="iframe-loader" id="iframe-loader">
+│       │           │   │       │   ├── <div class="loading-bar"></div>
+│       │           │   │       │   └── <div class="loading-text">
+│       │           │   │       │       └── <div id="loading-status">Jika dalam 5 detik tidak memuat, silakan refresh halaman.</div>
+│       │           │   │       │
+│       │           │   │       ├── <iframe id="main-player"
+│       │           │   │       │        src="https://videonode.de/mobile/hydrax/X2ansSkz_?v=1"
+│       │           │   │       │        name="main-player-iframe"
+│       │           │   │       │        frameborder="0" scrolling="no"
+│       │           │   │       │        allow="screen-wake-lock; autoplay; fullscreen; picture-in-picture"
+│       │           │   │       │        allowfullscreen
+│       │           │   │       │        title="Media player The Lego Batman Movie (2017)">
+│       │           │   │       │
+│       │           │   │       └── <button class="btn btn-secondary btn-small cinema-toggle hidden" id="closeCinema">X</button>
+│       │           │   │
+│       │           │   ├── <div class="player-action">
+│       │           │   │   ├── <ul class="action-left">
+│       │           │   │   │   ├── <li><a href="#" id="fullscreen-btn"><i class="fa-eye"></i> Fullscreen</a></li>
+│       │           │   │   │   ├── <li><a href="#" class="open-modal" data-target="#mdl-reports"><i class="fa-attention"></i> Reports</a></li>
+│       │           │   │   │   └── <li><a href="https://www.youtube.com/watch?v=aBJyp2LFHgk"
+│       │           │   │   │            target="_blank" rel="nofollow" class="yt-lightbox"
+│       │           │   │   │            data-title="The Lego Batman Movie (2017)">
+│       │           │   │   │            <i class="fa-video"></i> Trailer</a></li>
+│       │           │   │   └── <ul class="action-right sh">
+│       │           │   │       ├── <li><a href="#" id="cinema"><i class="fa-desktop"></i> Cinema</a></li>
+│       │           │   │       └── <li><a href="#" id="openPopup"><i class="fa-popup"></i> Popup</a></li>
+│       │           │   │
+│       │           │   └── <div class="player-options">
+│       │           │       ├── <i class="fa-server"></i><span>GANTI PLAYER</span>
+│       │           │       ├── <ul id="player-list">
+│       │           │       │   ├── <li><a href="https://videonode.de/mobile/hydrax/X2ansSkz_"
+│       │           │       │   │        class="active"
+│       │           │       │   │        data-url="https://videonode.de/mobile/hydrax/X2ansSkz_"
+│       │           │       │   │        data-server="hydrax">HYDRAX</a></li>
+│       │           │       │   └── <li><a href="https://videonode.de/mobile/cast/ay3nxkub6phq"
+│       │           │       │            data-url="https://videonode.de/mobile/cast/ay3nxkub6phq"
+│       │           │       │            data-server="cast">CAST</a></li>
+│       │           │       │        [2 SERVER STATIS — dinamis lain via youlike.dadadidi.de]
+│       │           │       └── <select id="player-select" aria-label="Select Player">
+│       │           │           ├── <option value="https://videonode.de/mobile/hydrax/X2ansSkz_"
+│       │           │           │        data-server="hydrax" selected>GANTI PLAYER HYDRAX</option>
+│       │           │           └── <option value="https://videonode.de/mobile/cast/ay3nxkub6phq"
+│       │           │                    data-server="cast">GANTI PLAYER CAST</option>
+│       │           │
+│       │           └── <div class="player-right">
+│       │               └── <div class="related-video-heading">MOVIE TERKAIT</div>
+│       │                   └── <div class="related-content">
+│       │                       └── <div class="video-list-wrapper">
+│       │                           └── <ul class="video-list">        [15 ITEM FILM TERKAIT]
+│       │                               ├── li → /batman-unlimited-monster-mayhem-2015
+│       │                               │      🖼️ film-batman-unlimited-monster-mayhem-2015.jpg (+.webp)
+│       │                               ├── li → /batman-beyond-return-joker-2000
+│       │                               │      🖼️ film-batman-beyond-return-of-the-joker-2000.jpg
+│       │                               ├── li → /batman-mask-phantasm-1993
+│       │                               │      🖼️ film-batman-mask-phantasm-1993.jpg
+│       │                               ├── li → /lego-batman-movie-dc-super-heroes-unite-2013
+│       │                               │      🖼️ film-lego-batman-the-movie-dc-super-heroes-unite-2013.jpg
+│       │                               ├── li → /batman-1989
+│       │                               │      🖼️ film-batman-1989.jpg
+│       │                               ├── li → /lego-dc-batman-family-matters-2019
+│       │                               │      🖼️ film-lego-dc-batman-family-matters-2019-lk21.jpg
+│       │                               ├── li → /lego-movie-2014
+│       │                               │      🖼️ film-the-lego-movie-2014.jpg
+│       │                               ├── li → /batman-under-the-red-hood-2010
+│       │                               │      🖼️ film-batman-under-the-red-hood-2010.jpg
+│       │                               ├── li → /batman-assault-on-arkham-2014
+│       │                               │      🖼️ film-batman-assault-on-arkham-2014.jpg
+│       │                               ├── li → /batman-the-long-halloween-part-two-2021
+│       │                               │      🖼️ film-batman-the-long-halloween-part-two-2021-lk21.jpg
+│       │                               ├── li → /batman-forever-1995
+│       │                               │      🖼️ film-batman-forever-1995.jpg
+│       │                               ├── li → /batman-the-dark-knight-returns-part-2-2013
+│       │                               │      🖼️ film-batman-the-dark-knight-returns-part-2-2013.jpg
+│       │                               ├── li → /dark-knight-2008
+│       │                               │      🖼️ film-the-dark-knight-2008.jpg
+│       │                               ├── li → /batman-return-caped-crusaders-2016
+│       │                               │      🖼️ film-batman-return-of-the-caped-crusaders-2016.jpg
+│       │                               └── li → /batman-killing-joke-2016
+│       │                                      🖼️ film-batman-the-killing-joke-2016.jpg
+│       │
+│       │
+│       ├── ══════════════════════════════════════════
+│       ├── SECTION 2: MAIN SECTION (INFO FILM)
+│       ├── ══════════════════════════════════════════
+│       └── <section class="main-section">
+│           └── <div class="container2">
+│               └── <div class="content-wrapper">
+│                   │
+│                   ├── ── CONTENT LEFT ──
+│                   ├── <div class="content-left">
+│                   │   │
+│                   │   ├── <div id="nativeAds"></div>
+│                   │   │
+│                   │   ├── <div class="movie-info">      ← [1] INFO FILM
+│                   │   │   ├── <h1>The Lego Batman Movie (2017)</h1>
+│                   │   │   ├── <div class="info-tag">
+│                   │   │   │   ├── Family
+│                   │   │   │   ├── BluRay
+│                   │   │   │   ├── 1080p
+│                   │   │   │   └── 1h 44m
+│                   │   │   ├── <div class="tag-list">
+│                   │   │   │   ├── <a href="/country/usa">United States</a>
+│                   │   │   │   ├── <a href="/country/denmark">Denmark</a>
+│                   │   │   │   ├── <a href="/genre/animation">Animation</a>
+│                   │   │   │   ├── <a href="/genre/action">Action</a>
+│                   │   │   │   └── <a href="/genre/adventure">Adventure</a>
+│                   │   │   ├── <div class="movie-action">
+│                   │   │   │   ├── <a href="https://fwd.xx1.red/forward.php?url=https://dadadidi.de/lego-batman-movie-2017/"
+│                   │   │   │   │      target="_blank" class="btn btn-small">
+│                   │   │   │   │      <i class="fa-download"></i>DOWNLOAD</a>
+│                   │   │   │   ├── <a href="#" data-target="#mdl-share" class="btn btn-secondary btn-small open-modal">
+│                   │   │   │   │      <i class="fa-share-1"></i>Share</a>
+│                   │   │   │   └── <a href="#" id="btn-save" class="btn btn-secondary btn-small">
+│                   │   │   │          <i class="fa-bookmark"></i>Save</a>
+│                   │   │   └── <div class="toast" id="save-toast"></div>
+│                   │   │
+│                   │   ├── <div class="movie-info">      ← [2] RATING + META
+│                   │   │   ├── <div class="rating-box">
+│                   │   │   │   ├── <div class="rating-average">
+│                   │   │   │   │   ├── <div class="rating-score">
+│                   │   │   │   │   │   └── <span class="rating-number" data-base-rating="7.3">7.3</span>
+│                   │   │   │   │   └── <div class="rating-stars-wrap">
+│                   │   │   │   │       ├── <div class="rating-stars">
+│                   │   │   │   │       │   ├── 7× <i class="fa-star filled">
+│                   │   │   │   │       │   ├── <span class="star-half">
+│                   │   │   │   │       │   │   ├── <i class="fa-star-empty">
+│                   │   │   │   │       │   │   └── <i class="fa-star filled" style="width:42%">
+│                   │   │   │   │       │   └── 2× <i class="fa-star-empty">
+│                   │   │   │   │       └── <div class="rating-users" data-base-votes="145684">145.684 pengguna</div>
+│                   │   │   │   └── <div class="rating-input">
+│                   │   │   │       ├── <p class="rating-input-label">Beri rating film ini:</p>
+│                   │   │   │       └── <div class="rating-input-stars" data-post-id="8776">
+│                   │   │   │           └── 10× <i class="fa-star" data-value="1..10">
+│                   │   │   ├── <div class="meta-info">
+│                   │   │   │   ├── <div class="synopsis collapsed">
+│                   │   │   │   │   Gotham City menghadapi ancaman baru ketika Joker berencana mengambil alih kota...
+│                   │   │   │   ├── <div class="detail hidden">
+│                   │   │   │   │   ├── <p>Sutradara: <a href="/director/chris-mckay">Chris McKay</a></p>
+│                   │   │   │   │   ├── <p>Bintang Film:
+│                   │   │   │   │   │   <a href="/artist/ralph-fiennes">Ralph Fiennes</a>,
+│                   │   │   │   │   │   <a href="/artist/michael-cera">Michael Cera</a>,
+│                   │   │   │   │   │   <a href="/artist/rosario-dawson">Rosario Dawson</a>,
+│                   │   │   │   │   │   <a href="/artist/will-arnett">Will Arnett</a></p>
+│                   │   │   │   │   ├── <p>Negara: <a href="/country/usa">United States</a>, <a href="/country/denmark">Denmark</a></p>
+│                   │   │   │   │   ├── <p>Votes: 145.684</p>
+│                   │   │   │   │   ├── <p>Release: 08 Feb 2017</p>
+│                   │   │   │   │   ├── <p>Updated: 06 Mar 2021 11:12:32</p>
+│                   │   │   │   │   │
+│                   │   │   │   │   └── 🖼️ <a href="https://poster.assetsy.de/wp-content/uploads/2017/02/film-the-lego-batman-movie-2017.jpg"
+│                   │   │   │   │            target="_blank" title="The Lego Batman Movie (2017)">
+│                   │   │   │   │       └── <picture>
+│                   │   │   │   │           ├── 🖼️ <source type="image/webp"
+│                   │   │   │   │           │           data-srcset="...film-the-lego-batman-movie-2017.jpg.webp">
+│                   │   │   │   │           ├── 🖼️ <source type="image/jpeg"
+│                   │   │   │   │           │           data-srcset="...film-the-lego-batman-movie-2017.jpg">
+│                   │   │   │   │           └── 🖼️ <img class="lazyload"
+│                   │   │   │   │                    alt="The Lego Batman Movie (2017)"
+│                   │   │   │   │                    style="border-radius:10px;margin:.5rem 0;width:100px;height:150px"
+│                   │   │   │   │                    width="200" height="300"
+│                   │   │   │   │                    decoding="async"
+│                   │   │   │   │                    data-src="https://poster.assetsy.de/wp-content/uploads/2017/02/film-the-lego-batman-movie-2017.jpg"
+│                   │   │   │   │                    itemprop="image"
+│                   │   │   │   │                    title="The Lego Batman Movie (2017)">
+│                   │   │   │   │       └── </picture></a>
+│                   │   │   │   │
+│                   │   │   │   └── <button class="btn-toggle-expand" style="margin-top:.3rem">Lihat selengkapnya</button>
+│                   │   │   └── <div class="toast" id="rating-toast">Terima kasih, rate sudah tersimpan!</div>
+│                   │   │
+│                   │   ├── <details style="margin-top:1rem">      ← [3] PETUNJUK UMUM
+│                   │   │   ├── <summary>PETUNJUK UMUM (Klik Untuk Baca)</summary>
+│                   │   │   ├── <p>Jika video tidak bisa diputar atau muncul error...</p>
+│                   │   │   ├── <ol> (6 langkah: GANTI PLAYER, Refresh, Ctrl+F5, koneksi, suara, Reports)</ol>
+│                   │   │   ├── <p>Jika tombol fullscreen tidak berfungsi:</p>
+│                   │   │   ├── <ul> (2 langkah: Chrome, Open in...)</ul>
+│                   │   │   ├── <p>Keterangan tambahan:</p>
+│                   │   │   ├── <ul> (10 poin: P2P 480p, CAST, Adblock, HD/Bluray, dll.)</ul>
+│                   │   │   └── <small><i>Last updated: 10 Sep 2025</i></small>
+│                   │   │
+│                   │   ├── <div class="simple-box" id="you-may-wrapper" style="display:none">   ← [4] HIDDEN
+│                   │   │   └── <div class="widget">
+│                   │   │       ├── <div class="header"><h2>You May Also Like..</h2></div>
+│                   │   │       └── <div class="slider-wrapper">
+│                   │   │           ├── scroll buttons (left/right)
+│                   │   │           └── <ul class="sliders" id="you-may-also-like"></ul>
+│                   │   │
+│                   │   ├── <div class="mob-related-video">     ← [5] MOVIE TERKAIT (SLIDER)
+│                   │   │   └── <div class="widget">
+│                   │   │       ├── <div class="header"><h2>Movie Terkait</h2></div>
+│                   │   │       └── <div class="slider-wrapper">
+│                   │   │           ├── scroll buttons (left/right)
+│                   │   │           └── <ul class="sliders">     [15 ITEM — sama dengan player-right]
+│                   │   │               ├── li → /batman-unlimited-monster-mayhem-2015
+│                   │   │               │   🖼️ poster .jpg/.webp • rating 5.6 • year 2015 • HD • 01:21
+│                   │   │               │   genre: Action, Adventure
+│                   │   │               ├── li → /batman-beyond-return-joker-2000
+│                   │   │               │   🖼️ rating 7.7 • 2000 • HD • 01:14
+│                   │   │               ├── li → /batman-mask-phantasm-1993
+│                   │   │               │   🖼️ rating 7.8 • 1993 • HD • 01:16
+│                   │   │               ├── li → /lego-batman-movie-dc-super-heroes-unite-2013
+│                   │   │               │   🖼️ rating 6.4 • 2013 • HD • 01:11
+│                   │   │               ├── li → /batman-1989
+│                   │   │               │   🖼️ rating 7.5 • 1989 • HD • 02:06
+│                   │   │               ├── li → /lego-dc-batman-family-matters-2019
+│                   │   │               │   🖼️ rating 6   • 2019 • HD • 01:12
+│                   │   │               ├── li → /lego-movie-2014
+│                   │   │               │   🖼️ rating 7.7 • 2014 • HD • 01:40
+│                   │   │               ├── li → /batman-under-the-red-hood-2010
+│                   │   │               │   🖼️ rating 8   • 2010 • HD • 01:15
+│                   │   │               ├── li → /batman-assault-on-arkham-2014
+│                   │   │               │   🖼️ rating 7.4 • 2014 • HD • 01:15
+│                   │   │               ├── li → /batman-the-long-halloween-part-two-2021
+│                   │   │               │   🖼️ rating 7.1 • 2021 • HD • 01:27
+│                   │   │               ├── li → /batman-forever-1995
+│                   │   │               │   🖼️ rating 5.4 • 1995 • HD • 02:02
+│                   │   │               ├── li → /batman-the-dark-knight-returns-part-2-2013
+│                   │   │               │   🖼️ rating 8.3 • 2013 • HD • 01:18
+│                   │   │               ├── li → /dark-knight-2008
+│                   │   │               │   🖼️ rating 9   • 2008 • HD • 02:32 • Action, Crime
+│                   │   │               ├── li → /batman-return-caped-crusaders-2016
+│                   │   │               │   🖼️ rating 6.7 • 2016 • HD • 01:18
+│                   │   │               └── li → /batman-killing-joke-2016
+│                   │   │                   🖼️ rating 6.4 • 2016 • HD • 01:12
+│                   │   │
+│                   │   ├── <div class="simple-box" style="margin:0;padding-bottom:0">   ← [6] MOOD
+│                   │   │   └── <div class="mood-reactions" data-post-id="8776" data-max="3">
+│                   │   │       ├── <p class="mood-reactions-title">Bagikan reaksimu terhadap film ini.</p>
+│                   │   │       ├── <ul class="mood-reactions-list">
+│                   │   │       │   ├── seru        (🔥 fire SVG)
+│                   │   │       │   ├── sedih       (😭 loudly-crying SVG)
+│                   │   │       │   ├── serem       (😱 scream SVG)
+│                   │   │       │   ├── kocak       (😂 tears-of-joy SVG)
+│                   │   │       │   ├── romantis    (🤗 hug SVG)
+│                   │   │       │   ├── inspiratif  (💡 bulb SVG)
+│                   │   │       │   ├── mikir       (🤔 thinking SVG)
+│                   │   │       │   └── gregetan    (😤 steam SVG)
+│                   │   │       └── <p class="mood-reactions-hint hidden">Kamu bisa pilih maksimal 3 mood</p>
+│                   │   │
+│                   │   └── <div class="comments" id="comments">     ← [7] KOMENTAR
+│                   │       └── <div class="simple-box">
+│                   │           ├── <script src="https://social.santai.lol/dist/Artalk.js?t=1" defer></script>
+│                   │           ├── <link href="https://social.santai.lol/dist/Artalk.css?t=1" rel="stylesheet">
+│                   │           ├── <style> (comment-warning CSS)</style>
+│                   │           ├── <div class="comment-warning">
+│                   │           │   ├── <strong>Perhatian Sebelum Berkomentar:</strong>
+│                   │           │   └── <div id="comment-confirm">
+│                   │           │       ├── <p>💬 Kolom komentar berisi pendapat...</p>
+│                   │           │       └── <button id="comment-confirm-btn">
+│                   │           │             Tampilkan Komentar (<span class="artalk-comment-count"
+│                   │           │             data-page-key="/lego-batman-movie-2017/">0</span>)
+│                   │           └── <div id="artalk" style="display:none;"></div>
+│                   │           └── <script defer>
+│                   │                 XHR GET → https://social.santai.lol/api/v2/stats/page_comment?site_name=Lk21&page_keys=/lego-batman-movie-2017/
+│                   │                 Artalk.init({ el:'#artalk', server:'https://social.santai.lol',
+│                   │                   site:'Lk21', pageKey:'/lego-batman-movie-2017/', pageTitle:'/lego-batman-movie-2017/' })
+│                   │           </script>
+│                   │
+│                   └── ── CONTENT RIGHT ──
+│                   └── <div class="content-right">
+│                       │
+│                       ├── <div class="side-widget">       ← [8] FOLLOW US
+│                       │   ├── <h2>FOLLOW US</h2>
+│                       │   └── <ul class="follow-us-bar">
+│                       │       ├── .instagram → https://www.instagram.com/lk21fans/
+│                       │       ├── .facebook  → https://www.facebook.com/groups/layarkaca21
+│                       │       ├── .twitter   → https://x.com/thelk21
+│                       │       └── .tele      → https://tele.lk21.de
+│                       │
+│                       └── <div class="side-widget">       ← [9] TERPOPULER
+│                           ├── <h2>TERPOPULER</h2>
+│                           └── <ul class="popular-movie-list">
+│                               ├── li → /spider-man-brand-new-day-2026
+│                               │   🖼️ 2026/10/film-spider-man-brand-new-day-2026-lk21.jpg (+.webp)
+│                               │   "Spider-Man: Brand New Day" | 2026
+│                               ├── li → /matchbox-movie-2026
+│                               │   🖼️ 2026/10/film-matchbox-movie-2026-lk21.jpg
+│                               ├── li → /insidious-out-further-2026
+│                               │   🖼️ 2026/10/film-insidious-out-further-2026-3-lk21.jpg
+│                               ├── li → /hope-2026
+│                               │   🖼️ 2026/10/film-hope-2026-lk21.jpg
+│                               ├── li → /fall-2-deadpoint-2026
+│                               │   🖼️ 2026/10/film-fall-2-deadpoint-2026-lk21.jpg
+│                               ├── li → /kung-fu-soccer-gong-fu-nv-zu-2026
+│                               │   🖼️ 2026/10/film-kung-fu-soccer-gong-fu-nv-zu-2026-lk21.jpg
+│                               └── li → /sakamoto-days-2026
+│                                   🖼️ 2026/09/film-sakamoto-days-2026-lk21.jpg
+│
+│   ├── ── MODALS ──
+│   ├── <div class="modal-overlay hidden" id="mdl-share">
+│   │   └── <ul class="share-button-bar">
+│   │       ├── .facebook → https://www.facebook.com/sharer/sharer.php?u=https://myd21.com/lego-batman-movie-2017
+│   │       ├── .twitter  → https://twitter.com/intent/tweet?url=...&text=...&hashtags=Layarkaca21,Lk21
+│   │       ├── .tele     → https://t.me/share/url?url=...&text=...
+│   │       └── .wa       → whatsapp://send?text=...
+│   │
+│   ├── <div class="modal-overlay hidden" id="mdl-subscribe">
+│   │   └── <a href="https://t.me/Lk21SubscribeBot?start=8776"
+│   │        id="btn-subscribe-confirm" data-post-id="8776" class="btn">Follow Sekarang</a>
+│   │
+│   ├── <div class="modal-overlay hidden" id="mdl-reports">
+│   │   └── <a href="https://tele.lk21.de" class="btn">Ajukan Laporan</a>
+│   │
+│   ├── <div id="yt-lightbox-modal">
+│   │   └── <div class="yt-lightbox-content">
+│   │       ├── <span class="yt-lightbox-close">×</span>
+│   │       └── <iframe id="yt-iframe"></iframe>
+│   │
+│   ├── <div class="modal-overlay hidden" id="mdl-trailer-not-found">
+│   │   └── <a id="btn-open-youtube" href="#" class="btn">Buka YouTube</a>
+│   │
+│   └── <div id="filter-overlay" class="filter-overlay hidden">
+│       └── <form class="form-filter" action="/populer/">
+│           ├── <select class="orderby">     Populer | Release | Rating | Latest
+│           ├── <select name="type">        both | movie | series
+│           ├── <select name="genre1">      29 genre
+│           ├── <select name="genre2">      29 genre
+│           ├── <select name="country">     47 negara
+│           ├── <select name="tahun">       1920–2026
+│           ├── <button Filter Movie>
+│           └── <button#filter-close-button> Batal
+│
+│   ├── ── MOBILE BOTTOM BAR ──
+│   ├── <nav class="mobile-bottom-bar">
+│   │   ├── <a href="/"><i class="fa-home"></i>Home</a>
+│   │   ├── <a href="https://fwd.xx1.red/forward.php?url=https://dadadidi.de/lego-batman-movie-2017/"
+│   │   │      target="_blank"><i class="fa-download"></i>Download</a>
+│   │   ├── <a href="#comments"><i class="fa-comment"></i>Komentar</a>
+│   │   ├── <a href="https://www.youtube.com/watch?v=aBJyp2LFHgk"
+│   │   │      target="_blank" rel="nofollow" class="yt-lightbox"
+│   │   │      data-title="The Lego Batman Movie (2017)"><i class="fa-video"></i>Trailer</a>
+│   │   └── <a href="#" class="open-modal" data-target="#mdl-share"><i class="fa-share-1"></i>Share</a>
+│   │
+│   ├── <style> (yt-lightbox CSS)</style>
+│   │
+│   ├── ── WATCH HISTORY JSON ──
+│   ├── <script id="watch-history-data" type="application/json">
+│   │   {
+│   │     "id": 8776,
+│   │     "title": "The Lego Batman Movie",
+│   │     "rating": "7.3",
+│   │     🖼️ "poster": "https://poster.assetsy.de/wp-content/uploads/2017/02/film-the-lego-batman-movie-2017.jpg",
+│   │     "slug": "lego-batman-movie-2017",
+│   │     "year": 2017,
+│   │     "runtime": "01:44"
+│   │   }
+│   ├── </script>
+│   │
+│   ├── <script src="https://assets.assetsy.de/js/player.js?v=v000009"></script>
+│   │
+│   ├── ── FOOTER ──
+│   ├── <footer>
+│   │   ├── <div class="footer-nav-wrapper">
+│   │   │   └── <div class="footer-nav">
+│   │   │       └── <div class="columns">
+│   │   │           ├── .column [Deskripsi film — dibintangi Ralph Fiennes, Michael Cera, Rosario Dawson, Will Arnett]
+│   │   │           ├── .column JELAJAHI
+│   │   │           │   └── /, /latest, /latest-series, /populer, /year/2025, /rekomendasi-film-pintar
+│   │   │           ├── .column GENRE POPULER
+│   │   │           │   └── /genre/{action,comedy,drama,horror,romance,crime}
+│   │   │           └── .column DISCLAIMER
+│   │   └── <div class="footer-copyright">
+│   │       └── © 2026 mamamas.xyz (Layarkaca21)
+│   │
+│   ├── <link rel="stylesheet" href="https://donasi.assetsy.de/seiklasnya.css?v000002">
+│   ├── <script src="https://donasi.assetsy.de/seiklasnya.js?t=mobile&v000002"></script>
+│   ├── <img src="//sstatic1.histats.com/0.gif?4777971&101" style="display:none">
+│   ├── <img src="//sstatic1.histats.com/0.gif?4979651&101" style="display:none">
+│   ├── <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce70..."
+│   │    data-cf-beacon='{"version":"2024.11.0","token":"06cbf2ded89448b2a97c43fd76b91148","r":1,"spa":2}'>
+│   └── <script> (Cloudflare challenge-platform — iframe tersembunyi + /cdn-cgi/challenge-platform/scripts/jsd/main.js)
+│
+└── </html>
